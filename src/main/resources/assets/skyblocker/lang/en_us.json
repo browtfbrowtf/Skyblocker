@@ -631,7 +631,7 @@
   "skyblocker.config.general.itemProtection.displayChatNotification": "Display Chat Notifications",
   "skyblocker.config.general.itemProtection.displayChatNotification.@Tooltip": "Displays a chat notification when toggling the protection state of an item.",
   "skyblocker.config.general.itemProtection.protectValuableConsumables": "Protect Valuable Consumables",
-  "skyblocker.config.general.itemProtection.protectValuableConsumables.@Tooltip": "Prevents consuming items such as Bottles of Jyrre, Dark Cacao Truffles, Discrite, Moby Ducks, and Rosewater Flasks before they have evolved.",
+  "skyblocker.config.general.itemProtection.protectValuableConsumables.@Tooltip": "Prevents consuming items such as Bottles of Jyrre, Dark Cacao Truffles, Discrite, Moby Ducks, Rosewater Flasks, and Not Very Moldy Bread before they have evolved.",
   "skyblocker.config.general.itemProtection.slotLockStyle": "Slot Lock Icon Style",
   "skyblocker.config.general.itemProtection.slotLockStyle.@Tooltip": "Choose between the fancy or the classic slot lock icon.",
   "skyblocker.config.general.itemProtection.slotLockStyle.style.CLASSIC": "Classic",
@@ -1372,6 +1372,8 @@
   "skyblocker.config.uiAndVisuals.chestValue.enableChestValue.@Tooltip": "Adds a button in containers to calculate the value of a container.",
   "skyblocker.config.uiAndVisuals.chestValue.incompleteColor": "Incomplete Color",
   "skyblocker.config.uiAndVisuals.chestValue.incompleteColor.@Tooltip": "The color to display when the price data is incomplete.",
+  "skyblocker.config.uiAndVisuals.chestValue.useNpcPriceOnly": "Use NPC Price Only",
+  "skyblocker.config.uiAndVisuals.chestValue.useNpcPriceOnly.@Tooltip": "Only use NPC price value and ignore Bazaar and Auction prices.",
 
   "skyblocker.config.uiAndVisuals.compactDamage": "Compact Damage",
   "skyblocker.config.uiAndVisuals.compactDamage.critDamageGradientEnd": "Crit Damage Gradient End Color",
